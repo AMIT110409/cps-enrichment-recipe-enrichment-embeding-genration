@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  batch-enrichment:
+    build:
+      context: .
+      dockerfile: Dockerfile.batch
+    image: recipe-batch-enrichment:latest
+    container_name: recipe-batch-enrichment
+    restart: "no"  # Run once, don't restart
+    
+    environment:
+      # Azure AI Search Configuration
+      - AZURE_SEARCH_ENDPOINT=${AZURE_SEARCH_ENDPOINT}
+      - AZURE_SEARCH_KEY=${AZURE_SEARCH_KEY:-}
+      - AZURE_SEARCH_INDEX_NAME=${AZURE_SEARCH_INDEX_NAME:-recipes-search-index}
+      
+      # Embedding Configuration
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-sentence-transformers}
+      - EMBEDDING_MODEL_NAME=${EMBEDDING_MODEL_NAME:-all-MiniLM-L6-v2}
+      - EMBEDDING_DIMENSIONS=${EMBEDDING_DIMENSIONS:-384}
+      - EMBEDDING_DEVICE=${EMBEDDING_DEVICE:-cpu}
+      
+      # Feature Flags
+      - ENABLE_EMBEDDING_ENRICHER=${ENABLE_EMBEDDING_ENRICHER:-true}
+      - ENABLE_EQUIPMENT_ENRICHER=${ENABLE_EQUIPMENT_ENRICHER:-true}
+      
+      # Logging
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - ENABLE_APP_INSIGHTS=${ENABLE_APP_INSIGHTS:-false}
+    
+    # Resource limits (adjust based on your needs)
+    deploy:
+      resources:
+        limits:
+          cpus: '4.0'
+          memory: 4G
+        reservations:
+          cpus: '1.0'
+          memory: 1G
+    
+    # Logging configuration
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+    
+    # Command can be overridden when running
+    # Example: docker-compose -f docker-compose.batch.yml run --rm batch-enrichment --top 100
+

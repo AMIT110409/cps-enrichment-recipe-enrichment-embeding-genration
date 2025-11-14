@@ -1,0 +1,136 @@
+[
+  {
+    "recipeId": "r1",
+    "name": "Tomato Pasta",
+    "description": "A simple tomato pasta",
+    "ingredients": [
+      "2 cups pasta",
+      "1 cup tomatoes",
+      "salt to taste"
+    ],
+    "instructions": "Boil pasta. Cook tomatoes. Mix and serve.",
+    "parsed_ingredients": [
+      {
+        "original_text": "2 cups pasta",
+        "quantity": "2",
+        "unit": "cups",
+        "ingredient_name": "pasta",
+        "preparation": null,
+        "normalized_name": "pasta"
+      },
+      {
+        "original_text": "1 cup tomatoes",
+        "quantity": "1",
+        "unit": "cup",
+        "ingredient_name": "tomatoes",
+        "preparation": null,
+        "normalized_name": "tomatoes"
+      },
+      {
+        "original_text": "salt to taste",
+        "quantity": null,
+        "unit": null,
+        "ingredient_name": "salt to taste",
+        "preparation": null,
+        "normalized_name": "salt to taste"
+      }
+    ],
+    "ingredient_categories": [
+      "vegetables",
+      "grains",
+      "spices"
+    ],
+    "equipment": [],
+    "equipment_count": 0,
+    "equipment_categories": {},
+    "embedding": [
+      "0.058823529411764705",
+      "0.5294117647058824",
+      "0.2627450980392157",
+      "0.6313725490196078",
+      "0.8156862745098039",
+      "0.40784313725490196",
+      "0.7058823529411765",
+      "0.35294117647058826",
+      "0.17647058823529413",
+      "0.5882352941176471",
+      "0.796078431372549",
+      "0.8980392156862745",
+      "0.9490196078431372",
+      "0.4745098039215686",
+      "0.7372549019607844",
+      "0.3686274509803922"
+    ],
+    "embedding_dimensions": 16,
+    "embedding_provider": "fake-provider",
+    "embedding_model": "fake-model",
+    "needs_enrichment": false
+  },
+  {
+    "recipeId": "r2",
+    "name": "Garlic Bread",
+    "description": "Crispy garlic bread",
+    "ingredients": [
+      "1 loaf bread",
+      "2 cloves garlic",
+      "butter"
+    ],
+    "instructions": "Slice bread. Spread garlic butter. Bake until crispy.",
+    "needs_enrichment": false,
+    "parsed_ingredients": [
+      {
+        "original_text": "1 loaf bread",
+        "quantity": "1",
+        "unit": null,
+        "ingredient_name": "loaf bread",
+        "preparation": null,
+        "normalized_name": "loaf bread"
+      },
+      {
+        "original_text": "2 cloves garlic",
+        "quantity": "2",
+        "unit": "cloves",
+        "ingredient_name": "garlic",
+        "preparation": null,
+        "normalized_name": "garlic"
+      },
+      {
+        "original_text": "butter",
+        "quantity": null,
+        "unit": null,
+        "ingredient_name": "butter",
+        "preparation": null,
+        "normalized_name": "butter"
+      }
+    ],
+    "ingredient_categories": [
+      "vegetables",
+      "grains",
+      "dairy"
+    ],
+    "equipment": [],
+    "equipment_count": 0,
+    "equipment_categories": {},
+    "embedding": [
+      "0.23921568627450981",
+      "0.6196078431372549",
+      "0.30980392156862746",
+      "0.15294117647058825",
+      "0.07450980392156863",
+      "0.03529411764705882",
+      "0.5176470588235295",
+      "0.7607843137254902",
+      "0.3803921568627451",
+      "0.6901960784313725",
+      "0.34509803921568627",
+      "0.17254901960784313",
+      "0.08627450980392157",
+      "0.043137254901960784",
+      "0.0196078431372549",
+      "0.5098039215686274"
+    ],
+    "embedding_dimensions": 16,
+    "embedding_provider": "fake-provider",
+    "embedding_model": "fake-model"
+  }
+]

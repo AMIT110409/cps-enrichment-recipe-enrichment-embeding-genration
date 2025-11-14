@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  recipe-enrichment:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: recipe-enrichment-service:latest
+    container_name: recipe-enrichment-service
+    restart: unless-stopped
+    
+    environment:
+      # Azure AI Search Configuration
+      - AZURE_SEARCH_ENDPOINT=${AZURE_SEARCH_ENDPOINT}
+      - AZURE_SEARCH_KEY=${AZURE_SEARCH_KEY:-}
+      - AZURE_SEARCH_INDEX_NAME=${AZURE_SEARCH_INDEX_NAME:-recipes-index}
+      
+      # Azure App Insights Configuration (Optional)
+      - APPLICATIONINSIGHTS_CONNECTION_STRING=${APPLICATIONINSIGHTS_CONNECTION_STRING:-}
+      - ENABLE_APP_INSIGHTS=${ENABLE_APP_INSIGHTS:-false}
+      
+      # Embedding Configuration
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-sentence-transformers}
+      
+      # Sentence-Transformers Configuration
+      - EMBEDDING_MODEL_NAME=${EMBEDDING_MODEL_NAME:-all-MiniLM-L6-v2}
+      - EMBEDDING_DIMENSIONS=${EMBEDDING_DIMENSIONS:-384}
+      - EMBEDDING_DEVICE=${EMBEDDING_DEVICE:-cpu}
+      
+      # Azure OpenAI Configuration
+      - AZURE_OPENAI_ENDPOINT=${AZURE_OPENAI_ENDPOINT:-}
+      - AZURE_OPENAI_API_KEY=${AZURE_OPENAI_API_KEY:-}
+      - AZURE_OPENAI_EMBEDDING_DEPLOYMENT=${AZURE_OPENAI_EMBEDDING_DEPLOYMENT:-text-embedding-ada-002}
+      - AZURE_OPENAI_API_VERSION=${AZURE_OPENAI_API_VERSION:-2024-02-01}
+      
+      # Service Configuration
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - BATCH_SIZE=${BATCH_SIZE:-50}
+      - MAX_RETRIES=${MAX_RETRIES:-3}
+      - ENRICHMENT_INTERVAL_SECONDS=${ENRICHMENT_INTERVAL_SECONDS:-60}
+      
+      # Feature Flags
+      - ENABLE_EMBEDDING_ENRICHER=${ENABLE_EMBEDDING_ENRICHER:-true}
+      - ENABLE_INGREDIENTS_ENRICHER=${ENABLE_INGREDIENTS_ENRICHER:-true}
+      - ENABLE_EQUIPMENT_ENRICHER=${ENABLE_EQUIPMENT_ENRICHER:-true}
+      - ENABLE_NUTRITIONAL_ENRICHER=${ENABLE_NUTRITIONAL_ENRICHER:-false}
+      
+      # Environment
+      - ENVIRONMENT=${ENVIRONMENT:-production}
+    
+    # Health check
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 512M
+    
+    # Logging configuration
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+

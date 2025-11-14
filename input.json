@@ -1,0 +1,3049 @@
+{
+    "results": [
+        {
+            "recipeId": "48545_1",
+            "name": "Sauce Cocktail",
+            "friendlyName": "Sauce Cocktail",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "ketchup 500.00",
+                "lemon, zest and juice 2.00",
+                "Horseradish 40.00",
+                "Worcestershire sauce 2.50",
+                "Hot sauce 4.00"
+            ],
+            "ingredientNames": [
+                "ketchup",
+                "lemon, zest and juice",
+                "Horseradish",
+                "Worcestershire sauce",
+                "Hot sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Combine the ketchup, lemon zest and juice, horseradish and Worcestershire sauce in a small bowl.  Add hot sauce if desired.  Mix well, then refrigerate until ready to serve.",
+            "instructionSteps": [
+                "Combine the ketchup, lemon zest and juice, horseradish and Worcestershire sauce in a small bowl.  Add hot sauce if desired.  Mix well, then refrigerate until ready to serve."
+            ],
+            "categoryIds": [
+                13
+            ],
+            "categoryNames": [
+                "Accompaniments"
+            ],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 20021,
+            "facilityGroupId": 12588,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 12,
+            "costPerServing": 1.0,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2019-05-21T14:31:07.197+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "26391_1",
+            "name": "Lingonberry sauce",
+            "friendlyName": "Lingonberry sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Lingonberry sauce 30.00"
+            ],
+            "ingredientNames": [
+                "Lingonberry sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Serve lingonberry sauce with 1oz ladle",
+            "instructionSteps": [
+                "Serve lingonberry sauce with 1oz ladle"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1803,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 1,
+            "costPerServing": 1.0,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2017-03-06T21:07:35.573+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "46543_1",
+            "name": "Cocktail Sauce",
+            "friendlyName": "Cocktail Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Seafood Sauce 1.00"
+            ],
+            "ingredientNames": [
+                "Seafood Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Recipe: Cocktail Sauce( # 18228--Sauce Cocktail Bulk) Lunch --Sauce Week: 1 Day: Wednesday Serving Size: 1 Fluid Ounce Cook Time: Cook Temperature: Cook Method: Recipe Yields Step # Prod/Recipe # Ingredients (Prep Method) 15 25 40 50 75 100 1 Not Linked SAUCE SEAFOOD CKTL 1 7/8 Cup 3 1/8 Cup 1 1/4 Qt 1 1/2 Qt 2 1/3 Qt 3 1/8 Qt Instructions : Step #: 1 WASH HANDS BEFORE BEGINNING PREPARATION. SANITIZE ALL SURFACES AND EQUIPMENT. CCP - Chill sauce to an internal temperature of <41F. Serve: 1 fl oz ladle CCP - Maintain at an internal temperature of <41F. April 26,",
+            "instructionSteps": [
+                "Recipe: Cocktail Sauce( # 18228--Sauce Cocktail Bulk) Lunch --Sauce Week: 1 Day: Wednesday Serving Size: 1 Fluid Ounce Cook Time: Cook Temperature: Cook Method: Recipe Yields Step # Prod/Recipe # Ingredients (Prep Method) 15 25 40 50 75 100 1 Not Linked SAUCE SEAFOOD CKTL 1 7/8 Cup 3 1/8 Cup 1 1/4 Qt 1 1/2 Qt 2 1/3 Qt 3 1/8 Qt Instructions : Step #: 1 WASH HANDS BEFORE BEGINNING PREPARATION. SANITIZE ALL SURFACES AND EQUIPMENT. CCP - Chill sauce to an internal temperature of <41F. Serve: 1 fl oz ladle CCP - Maintain at an internal temperature of <41F. April 26,"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2319,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 60,
+            "costPerServing": 0.2,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2019-04-30T18:40:00.53+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "33938_1",
+            "name": "Apple sauce",
+            "friendlyName": "Apple sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "apple sauce 1.00"
+            ],
+            "ingredientNames": [
+                "apple sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "open can apple sauce scoop into a nappie.",
+            "instructionSteps": [
+                "open can apple sauce scoop into a nappie."
+            ],
+            "categoryIds": [
+                9
+            ],
+            "categoryNames": [
+                "Z-Temp"
+            ],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 798,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 47,
+            "costPerServing": 0.1,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:40.82+00:00",
+            "dateCreated": "2018-02-06T17:10:19.097+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "26590_1",
+            "name": ". Sauce,Alfredo",
+            "friendlyName": ".  Alfredo Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Alfredo Classic 2.00"
+            ],
+            "ingredientNames": [
+                "Sauce,Alfredo Classic"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Pan Alfredo sauce as per production sheets cover & refrigerate.  On the villa re therm, ensuring and internal temperature of sauce reaches {165°F/74°C for at least 15 seconds}. At the point of service top noodles with alfredo sauce.    Hold hot for service at {>140ºF/60ºC for a maximum of 2 hours}.",
+            "instructionSteps": [
+                "Pan Alfredo sauce as per production sheets cover & refrigerate.  On the villa re therm, ensuring and internal temperature of sauce reaches {165°F/74°C for at least 15 seconds}. At the point of service top noodles with alfredo sauce.    Hold hot for service at {>140ºF/60ºC for a maximum of 2 hours}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                8
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Modified Diabetic"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1943,
+            "facilityGroupId": 11378,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 24,
+            "costPerServing": 0.4,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2017-03-22T22:56:07.287+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "63459_1",
+            "name": "Cheese Sauce*",
+            "friendlyName": "Cheese Sauce*",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Cheese Sauce Mix 640.00",
+                "Water 4.00"
+            ],
+            "ingredientNames": [
+                "Cheese Sauce Mix",
+                "Water"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "In large sauce, whisk instant Cheese Sauce mix into cold water. Cook over medium heat. Bring to boil, stirring frequently. Reduce heat and simmer for 2-3 min., stirring occasionally",
+            "instructionSteps": [
+                "In large sauce, whisk instant Cheese Sauce mix into cold water. Cook over medium heat. Bring to boil, stirring frequently. Reduce heat and simmer for 2-3 min., stirring occasionally"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                8,
+                12,
+                22,
+                20,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Modified Diabetic",
+                "Pureed",
+                "Soft & Bite Sized",
+                "Pureed Thickened",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1763,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 75,
+            "costPerServing": 0.16,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-02-08T18:53:56.433+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "50569_1",
+            "name": "Tartar sauce",
+            "friendlyName": "Tartar Sauce MH",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Tartar 15.00"
+            ],
+            "ingredientNames": [
+                "Sauce,Tartar"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Open sauce packet and serve on the plate.",
+            "instructionSteps": [
+                "Open sauce packet and serve on the plate."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2103,
+            "facilityGroupId": 242,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 1,
+            "costPerServing": 0.06,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:19.243+00:00",
+            "dateCreated": "2019-08-27T17:26:21.77+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "19847_1",
+            "name": "Sauce,Alfredo",
+            "friendlyName": "Alfredo Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Alfredo Mix 510.00 AP",
+                "Water 3.00 AP"
+            ],
+            "ingredientNames": [
+                "Sauce,Alfredo Mix",
+                "Water"
+            ],
+            "ingredientAttributes": [
+                "AP"
+            ],
+            "instructions": "In a saucepan, stir the sauce mix into cold water.  Cook over medium heat.  Bring to a boil, stirring occasionally.  Reduce heat and simmer, covered for 2-3 minutes, stirring occasionally.  Ensure internal temperature of sauce reaches {165°F/74°C for at least 15 seconds}.    Hold hot for service at {>140ºF/60ºC for a maximum of 2 hours}.  Source: Dr. Oetker Revised By: Complete Purchasing Services",
+            "instructionSteps": [
+                "In a saucepan, stir the sauce mix into cold water.  Cook over medium heat.  Bring to a boil, stirring occasionally.  Reduce heat and simmer, covered for 2-3 minutes, stirring occasionally.  Ensure internal temperature of sauce reaches {165°F/74°C for at least 15 seconds}.    Hold hot for service at {>140ºF/60ºC for a maximum of 2 hours}.  Source: Dr. Oetker Revised By: Complete Purchasing Services"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [
+                1
+            ],
+            "therapeuticCategoryNames": [
+                "International"
+            ],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 24,
+            "costPerServing": 0.56,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T10:07:47.433+00:00",
+            "dateCreated": "2025-07-25T13:24:37.367+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "32001_1",
+            "name": "Pesto Tomato Sauce",
+            "friendlyName": "Pesto Tomato Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Tomato sauce, canned 8.52",
+                "Pesto sauce, frozen 4.00"
+            ],
+            "ingredientNames": [
+                "Tomato sauce, canned",
+                "Pesto sauce, frozen"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Completely thaw pesto sauce. Combine both ingredients in sauce pot and heat through",
+            "instructionSteps": [
+                "Completely thaw pesto sauce. Combine both ingredients in sauce pot and heat through"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 135,
+            "facilityGroupId": 138,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 120,
+            "costPerServing": 0.69,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:43.993+00:00",
+            "dateCreated": "2017-11-23T22:41:35.887+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "10664_1",
+            "name": "Mozzarella,Sticks & Tomato Sauce",
+            "friendlyName": "Mozzarella Sticks and Tomato Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Mozzarella,Sticks 100.00 AP",
+                "Sauce,Pasta Tomato 2.00 AP"
+            ],
+            "ingredientNames": [
+                "Mozzarella,Sticks",
+                "Sauce,Pasta Tomato"
+            ],
+            "ingredientAttributes": [
+                "AP"
+            ],
+            "instructions": "Preheat Standard oven to 450°F / 230°C.  Place mozzarella sticks in a single layer on a baking sheet and bake for 4 - 5 minutes turning once during baking.    Serve 40 mL tomato sauce in a ramekin for dipping.  Serve immediately.  Source:  Aramark.net Revised by:  Complete Purchasing Services",
+            "instructionSteps": [
+                "Preheat Standard oven to 450°F / 230°C.  Place mozzarella sticks in a single layer on a baking sheet and bake for 4 - 5 minutes turning once during baking.    Serve 40 mL tomato sauce in a ramekin for dipping.  Serve immediately.  Source:  Aramark.net Revised by:  Complete Purchasing Services"
+            ],
+            "categoryIds": [
+                13
+            ],
+            "categoryNames": [
+                "Accompaniments"
+            ],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 0.94,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2025-10-22T20:58:02.123+00:00",
+            "dateCreated": "2025-10-22T20:58:02.123+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "61712_1",
+            "name": "Sauce Meat",
+            "friendlyName": "Sauce Meat",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Ground Beef 20.00",
+                "Onions 3.00",
+                "Marinara Sauce 19.00"
+            ],
+            "ingredientNames": [
+                "Ground Beef",
+                "Onions",
+                "Marinara Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Brown beef and onions. Add marinara sauce, and season to taste with Italian seasoning, garlic, salt and pepper.",
+            "instructionSteps": [
+                "Brown beef and onions. Add marinara sauce, and season to taste with Italian seasoning, garlic, salt and pepper."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 4380,
+            "facilityGroupId": 420,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 100,
+            "costPerServing": 1.74,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-24T17:21:29.967+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "26135_1",
+            "name": "Sauce,Tomato OS",
+            "friendlyName": "Tomato Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Tomato 1.50 AP"
+            ],
+            "ingredientNames": [
+                "Sauce,Tomato"
+            ],
+            "ingredientAttributes": [
+                "AP"
+            ],
+            "instructions": "Pour sauce into a pot and heat.\n\nHold hot for service {>140°F/60°C for a maximum of 2 hours}.\n\nSource: Complete Purchasing Services\n",
+            "instructionSteps": [
+                "Pour sauce into a pot and heat.\n\nHold hot for service {>140°F/60°C for a maximum of 2 hours}.\n\nSource: Complete Purchasing Services\n"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                31,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lactose Restricted",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 0.07,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2024-11-27T20:25:43.043+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "56829_1",
+            "name": "Rosee Sauce",
+            "friendlyName": "Rosee Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Pasta Sauce 850.00",
+                "Cream 10% 250.00",
+                "Parm Cheese 60.00"
+            ],
+            "ingredientNames": [
+                "Pasta Sauce",
+                "Cream 10%",
+                "Parm Cheese"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Heat butter and oil over medium heat. Add onions and garlic and saute for a minute or so.   Pour in tomato sauce. Stir and cook over low heat for 25 to 30 minutes, stirring occasionally.  Remove from heat and stir in milk or cream.  Add cheese to taste, then check seasonings.",
+            "instructionSteps": [
+                "Heat butter and oil over medium heat. Add onions and garlic and saute for a minute or so.   Pour in tomato sauce. Stir and cook over low heat for 25 to 30 minutes, stirring occasionally.  Remove from heat and stir in milk or cream.  Add cheese to taste, then check seasonings."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                8,
+                12,
+                16,
+                22,
+                18,
+                20,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Modified Diabetic",
+                "Pureed",
+                "Lacto Ovo Vegetarian",
+                "Soft & Bite Sized",
+                "Gluten Restricted",
+                "Pureed Thickened",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2507,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 4,
+            "costPerServing": 0.25,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:22.073+00:00",
+            "dateCreated": "2020-02-14T14:00:36.833+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "69160_1",
+            "name": "Sauce,Pesto Cream",
+            "friendlyName": "Pesto Cream Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Cream OS Dry Mix 1.50 REC",
+                "Sauce,Pesto 90.00 AP"
+            ],
+            "ingredientNames": [
+                "Sauce,Cream OS Dry Mix",
+                "Sauce,Pesto"
+            ],
+            "ingredientAttributes": [
+                "REC",
+                "AP"
+            ],
+            "instructions": "Prepare cream sauce as per corresponding recipe. Whisk in pesto until completely combined. Ensure sauce reaches an internal temperature of at least {165°F/74°C for a minimum of 15 seconds}. Hold hot for service at {>140°F/60°C}.",
+            "instructionSteps": [
+                "Prepare cream sauce as per corresponding recipe. Whisk in pesto until completely combined. Ensure sauce reaches an internal temperature of at least {165°F/74°C for a minimum of 15 seconds}. Hold hot for service at {>140°F/60°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 0.1,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": null,
+            "dateCreated": "2023-04-12T18:24:52.55+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "61274_1",
+            "name": "Apple sauce, unsweetened",
+            "friendlyName": "Apple Sauce, unsweetened",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Apple Sauce Unsweetened 6.25"
+            ],
+            "ingredientNames": [
+                "Apple Sauce Unsweetened"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}.",
+            "instructionSteps": [
+                "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1140,
+            "facilityGroupId": 164,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.37,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-16T17:26:56.19+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "55593_1",
+            "name": "Seafood Sauce",
+            "friendlyName": "Seafood Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Seafood Sauce 750.00"
+            ],
+            "ingredientNames": [
+                "Seafood Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Serve accordingly.  Refrigerate until ready to use at  {<40°F/4°C}.",
+            "instructionSteps": [
+                "Serve accordingly.  Refrigerate until ready to use at  {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1889,
+            "facilityGroupId": 13042,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.06,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:20.4+00:00",
+            "dateCreated": "2019-11-19T15:00:19.64+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "60989_1",
+            "name": "Apple sauce, unsweetened",
+            "friendlyName": "Apple Sauce, unsweetened",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Apple Sauce Unsweetened 6.25"
+            ],
+            "ingredientNames": [
+                "Apple Sauce Unsweetened"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}.",
+            "instructionSteps": [
+                "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1114,
+            "facilityGroupId": 164,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.37,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-16T17:26:56.19+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "73818_1",
+            "name": "Berry Sauce",
+            "friendlyName": "Berry Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Berry Sauce 6.20",
+                "Berry Sauce 35.00"
+            ],
+            "ingredientNames": [
+                "Berry Sauce",
+                "Berry Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Combine Berries, steam.  Mix until well combined.    Portion fruit into serving bowls. Keep chilled for service at {<40°F/4°C}.  All texture modified recipes must be tested at Point of Service using the IDDSI Audit Tools to ensure the recipes meet the criteria of the IDDSI Framework and are suitable for each residents needs.",
+            "instructionSteps": [
+                "Combine Berries, steam.  Mix until well combined.    Portion fruit into serving bowls. Keep chilled for service at {<40°F/4°C}.  All texture modified recipes must be tested at Point of Service using the IDDSI Audit Tools to ensure the recipes meet the criteria of the IDDSI Framework and are suitable for each residents needs."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                8,
+                12,
+                16,
+                22,
+                18,
+                20,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Modified Diabetic",
+                "Pureed",
+                "Lacto Ovo Vegetarian",
+                "Soft & Bite Sized",
+                "Gluten Restricted",
+                "Pureed Thickened",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3332,
+            "facilityGroupId": 11225,
+            "regionId": 1,
+            "statusId": 3,
+            "statusName": "Draft",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.17,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-11-08T19:08:05.07+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "36285_1",
+            "name": "Sauce Rose",
+            "friendlyName": "Sauce Rose",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Tomato sauce, canned 11.36",
+                "Cream, 18% 3.00",
+                "Salt 50.00",
+                "Pepper, black, ground 30.00",
+                "Sugar, white 20.00"
+            ],
+            "ingredientNames": [
+                "Tomato sauce, canned",
+                "Cream, 18%",
+                "Salt",
+                "Pepper, black, ground",
+                "Sugar, white"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Mix all ingredients together in large bowl. Portion in to inserts according to neightbourhood numbers. Heat sauce in streamer to internal temperature of 185 degrees F before service",
+            "instructionSteps": [
+                "Mix all ingredients together in large bowl. Portion in to inserts according to neightbourhood numbers. Heat sauce in streamer to internal temperature of 185 degrees F before service"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 135,
+            "facilityGroupId": 138,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 150,
+            "costPerServing": 0.03,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2018-03-23T18:21:02.337+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "60809_1",
+            "name": "Apple sauce, unsweetened",
+            "friendlyName": "Apple Sauce, unsweetened",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Apple Sauce Unsweetened 6.25"
+            ],
+            "ingredientNames": [
+                "Apple Sauce Unsweetened"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}.",
+            "instructionSteps": [
+                "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1354,
+            "facilityGroupId": 164,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.37,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-16T17:26:56.19+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "67463_1",
+            "name": "hoisin sauce",
+            "friendlyName": "hoisin sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "hoisin sauce 3.78"
+            ],
+            "ingredientNames": [
+                "hoisin sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "use accordingly for recipe",
+            "instructionSteps": [
+                "use accordingly for recipe"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3169,
+            "facilityGroupId": 37,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 120,
+            "costPerServing": 0.18,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-05-05T15:53:41.68+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "49740_1",
+            "name": "Cranberry Sauce MH",
+            "friendlyName": "Cranberry Sauce MH",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Cranberry Sauce 375.00"
+            ],
+            "ingredientNames": [
+                "Cranberry Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "1) Put some sauce in a bowl for both floors. 2) Scoop onto plate during service.  Suitable for all textures and diets.",
+            "instructionSteps": [
+                "1) Put some sauce in a bowl for both floors. 2) Scoop onto plate during service.  Suitable for all textures and diets."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                12
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Pureed"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2103,
+            "facilityGroupId": 242,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 25,
+            "costPerServing": 1.0,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:19.243+00:00",
+            "dateCreated": "2019-07-25T17:46:34.59+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "9122_1",
+            "name": "Sauce,Tartar Tarragon",
+            "friendlyName": "Tarragon Tartar Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Tartar 1.50 AP",
+                "Tarragon 15.00 AP"
+            ],
+            "ingredientNames": [
+                "Sauce,Tartar",
+                "Tarragon"
+            ],
+            "ingredientAttributes": [
+                "AP"
+            ],
+            "instructions": "Mix the taragon into the tartar sauce and stir until well combined.    Serve accordingly.  Keep chilled for service at  {<40°F/4°C}.",
+            "instructionSteps": [
+                "Mix the taragon into the tartar sauce and stir until well combined.    Serve accordingly.  Keep chilled for service at  {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                31,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lactose Restricted",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 0.19,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T00:37:37.247+00:00",
+            "dateCreated": "2024-11-27T09:50:16.227+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "28698_1",
+            "name": "Orange BBQ Sauce",
+            "friendlyName": "Orange BBQ Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Marmalade 250.00",
+                "BBQ Sauce 250.00"
+            ],
+            "ingredientNames": [
+                "Marmalade",
+                "BBQ Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "In a sauce pan heat ingredients until melted and combined. Pour over drained browned and braised pork. Continue to cook until warmed through. Hold for services",
+            "instructionSteps": [
+                "In a sauce pan heat ingredients until melted and combined. Pour over drained browned and braised pork. Continue to cook until warmed through. Hold for services"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2507,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 8,
+            "costPerServing": 50.0,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:47.433+00:00",
+            "dateCreated": "2017-06-13T16:02:04.9+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "61416_1",
+            "name": "Apple sauce, unsweetened",
+            "friendlyName": "Apple Sauce, unsweetened",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Apple Sauce Unsweetened 6.25"
+            ],
+            "ingredientNames": [
+                "Apple Sauce Unsweetened"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}.",
+            "instructionSteps": [
+                "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1147,
+            "facilityGroupId": 164,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.37,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-16T17:26:56.19+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "61558_1",
+            "name": "Apple sauce, unsweetened",
+            "friendlyName": "Apple Sauce, unsweetened",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Apple Sauce Unsweetened 6.25"
+            ],
+            "ingredientNames": [
+                "Apple Sauce Unsweetened"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}.",
+            "instructionSteps": [
+                "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1144,
+            "facilityGroupId": 164,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.37,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-16T17:26:56.19+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "61131_1",
+            "name": "Apple sauce, unsweetened",
+            "friendlyName": "Apple Sauce, unsweetened",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Apple Sauce Unsweetened 6.25"
+            ],
+            "ingredientNames": [
+                "Apple Sauce Unsweetened"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}.",
+            "instructionSteps": [
+                "Portion apple sauce into serving bowls. Keep chilled for service at {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2690,
+            "facilityGroupId": 164,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.37,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-16T17:26:56.19+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "10373_1",
+            "name": "Beef,Meatballs Tomato Sauce",
+            "friendlyName": "Meatballs in Tomato Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Marinara 2.00 REC",
+                "Beef,Meatballs 38.00 REC"
+            ],
+            "ingredientNames": [
+                "Sauce,Marinara",
+                "Beef,Meatballs"
+            ],
+            "ingredientAttributes": [
+                "REC"
+            ],
+            "instructions": "Prepare marinara sauce as per recipe.\n\nEnsure that the product reaches the internal temperature of {165°F/74°C for a minimum of 15 seconds}.\n\nHold hot  at {>140°F/60°C}.\n Prepare meatballs as per recipe.\n\nEnsure internal temperature reaches {>165°F / 74°C for a minimum of 15 seconds}.\n\nAdd the meatballs to the sauce.\n\nHold hot for service at  {>140°F/60°C for a maximum of 2 hours}.\n",
+            "instructionSteps": [
+                "Prepare marinara sauce as per recipe.\n\nEnsure that the product reaches the internal temperature of {165°F/74°C for a minimum of 15 seconds}.\n\nHold hot  at {>140°F/60°C}.\n",
+                "Prepare meatballs as per recipe.\n\nEnsure internal temperature reaches {>165°F / 74°C for a minimum of 15 seconds}.\n\nAdd the meatballs to the sauce.\n\nHold hot for service at  {>140°F/60°C for a maximum of 2 hours}.\n"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                31,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lactose Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 1.05,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T00:37:37.247+00:00",
+            "dateCreated": "2025-08-20T05:50:14.72+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "56751_1",
+            "name": "Copy of Sauce,Tomato OS",
+            "friendlyName": "Copy of Tomato Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Tomato 1.50"
+            ],
+            "ingredientNames": [
+                "Sauce,Tomato"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Pour sauce into a pot and heat.  Hold hot for service {>140°F/60°C for a maximum of 2 hours}.   Source: Complete Purchasing Services",
+            "instructionSteps": [
+                "Pour sauce into a pot and heat.  Hold hot for service {>140°F/60°C for a maximum of 2 hours}.   Source: Complete Purchasing Services"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1791,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.05,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:21.323+00:00",
+            "dateCreated": "2020-02-13T18:14:14.837+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "74590_1",
+            "name": "Penne & Veg. Meat Sauce",
+            "friendlyName": "Penne & Veg. Meat Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Veg Meat Sauce 1.50",
+                "Penne, Pasta 2.66",
+                "Water 3.50"
+            ],
+            "ingredientNames": [
+                "Veg Meat Sauce",
+                "Penne, Pasta",
+                "Water"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Pull meat sauce from freezer. Cook to internal temp. of 74C/165F held for 15 seconds. Heat sauce to internal temperature of 71C/160F for 15 seconds. Cook penne in boiling water.  Drain. 125 ml spaghetti and 125 ml sauce per serving. CCP - Maintain >140F/60C for only 4 hours. CCP - Cool: Product must reach 140F/60C to 70F/21C within 2 hours and 70F/21C to 40F/4C within 4 hours. CCP - Reheat: to temp. of 165F/74C held for 15 seconds within 1 hour - one time only",
+            "instructionSteps": [
+                "Pull meat sauce from freezer. Cook to internal temp. of 74C/165F held for 15 seconds. Heat sauce to internal temperature of 71C/160F for 15 seconds.",
+                "Cook penne in boiling water.  Drain. 125 ml spaghetti and 125 ml sauce per serving. CCP - Maintain >140F/60C for only 4 hours. CCP - Cool: Product must reach 140F/60C to 70F/21C within 2 hours and 70F/21C to 40F/4C within 4 hours. CCP - Reheat: to temp. of 165F/74C held for 15 seconds within 1 hour - one time only"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 764,
+            "facilityGroupId": 266,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 10,
+            "costPerServing": 0.9,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-12-12T15:51:21.447+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "33650_1",
+            "name": "Cherry Sauce",
+            "friendlyName": "Cherry Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Cherry Sauce 1.00"
+            ],
+            "ingredientNames": [
+                "Cherry Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "1",
+            "instructionSteps": [
+                "1"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2139,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 1,
+            "costPerServing": 0.25,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:37.247+00:00",
+            "dateCreated": "2018-01-26T18:09:24.05+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "16769_1",
+            "name": "Strawberry sauce",
+            "friendlyName": "Strawberry sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "strawberry sauce 30.00"
+            ],
+            "ingredientNames": [
+                "strawberry sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "1. Thaw frozen strawberries 2. Serve 30 ml with crepes or other recipes   Purchased product from Sysco.   Nutrients based on 100 ml as listed on package",
+            "instructionSteps": [
+                "1. Thaw frozen strawberries 2. Serve 30 ml with crepes or other recipes   Purchased product from Sysco.   Nutrients based on 100 ml as listed on package"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2505,
+            "facilityGroupId": 12855,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 1,
+            "costPerServing": 0.17,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T00:37:43.993+00:00",
+            "dateCreated": "2016-05-02T11:34:36.643+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "50758_1",
+            "name": "Cauliflower w/ cheese sauce",
+            "friendlyName": "Cauliflower w/ cheese sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Cheese sauce 1.00",
+                "Cauliflower 6.25"
+            ],
+            "ingredientNames": [
+                "Cheese sauce",
+                "Cauliflower"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Make cheese sauce according to directions on package. Hold hot at or above {>140°F/60°C} until needed. Prepare cauliflower as per regular recipe.",
+            "instructionSteps": [
+                "Make cheese sauce according to directions on package. Hold hot at or above {>140°F/60°C} until needed.",
+                "Prepare cauliflower as per regular recipe."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2337,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.5,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:19.243+00:00",
+            "dateCreated": "2019-09-13T15:35:26.013+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "21381_1",
+            "name": "Tomato Basil Sauce",
+            "friendlyName": "Tomato Basil Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Tomato Basil Pasta Sauce 1.50"
+            ],
+            "ingredientNames": [
+                "Tomato Basil Pasta Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Heat sauce as per manufacturers instructions.  Hold hot for service at{>140°F/60°C for a maximum of 2 hours}.",
+            "instructionSteps": [
+                "Heat sauce as per manufacturers instructions.  Hold hot for service at{>140°F/60°C for a maximum of 2 hours}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2332,
+            "facilityGroupId": 97,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.31,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:43.993+00:00",
+            "dateCreated": "2016-06-24T19:05:54.57+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "27821_1",
+            "name": "Orange Ginger Cream Sauce",
+            "friendlyName": "Orange Ginger Cream Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "White Sauce  800.00",
+                "Orange juice 700.00",
+                "ginger  50.00",
+                "chives chopped 60.00"
+            ],
+            "ingredientNames": [
+                "White Sauce ",
+                "Orange juice",
+                "ginger ",
+                "chives chopped"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Prepare whits sauce as per the regular recipe. Keep hot until needed Gently whisk juice, ginger, and chives into white sauce and hold for service.",
+            "instructionSteps": [
+                "Prepare whits sauce as per the regular recipe. Keep hot until needed",
+                "Gently whisk juice, ginger, and chives into white sauce and hold for service."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2507,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 13.0,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:40.82+00:00",
+            "dateCreated": "2017-05-02T11:55:53.83+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "9460_1",
+            "name": "Sauce,Enchilada",
+            "friendlyName": "Enchilada Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Oil,Canola 45.00 AP",
+                "Onions,Fresh,Diced Fine 45.00 AP",
+                "Garlic Cloves,Fresh,Minced 8.00 EP",
+                "Chili,Powder 25.00 AP",
+                "Cumin 5.00 AP",
+                "Tomato,Paste 175.00 AP",
+                "Vegetable,Broth 1.50 REC",
+                "Sauce,Hot 1.00 AP",
+                "Oregano,Leaves 2.00 AP"
+            ],
+            "ingredientNames": [
+                "Oil,Canola",
+                "Onions,Fresh,Diced Fine",
+                "Garlic Cloves,Fresh,Minced",
+                "Chili,Powder",
+                "Cumin",
+                "Tomato,Paste",
+                "Vegetable,Broth",
+                "Sauce,Hot",
+                "Oregano,Leaves"
+            ],
+            "ingredientAttributes": [
+                "AP",
+                "EP",
+                "REC"
+            ],
+            "instructions": "Sauté onion and garlic in oil until onion is transparent.  Add chili powder, cumin and tomato paste.  Sauté 5 minutes  Add stock, bring sauce to a boil and simmer 20 minutes.  Add salt, hot sauce and oregano; simmer 5 minutes.  Ensure internal temperature of sauce reaches at least {165°F/74°C for a minimum of 15 seconds}.  Sauce should be the consistency of a thin cream sauce.  Tighten with roux if necessary.  Keep hot for service.  Enchilada sauce is a general, all purpose Mexican sauce.    Source: ARAMARK.net Revised by: Complete Purchasing Services/GESPRA",
+            "instructionSteps": [
+                "Sauté onion and garlic in oil until onion is transparent.  Add chili powder, cumin and tomato paste.  Sauté 5 minutes  Add stock, bring sauce to a boil and simmer 20 minutes.  Add salt, hot sauce and oregano; simmer 5 minutes.  Ensure internal temperature of sauce reaches at least {165°F/74°C for a minimum of 15 seconds}.  Sauce should be the consistency of a thin cream sauce.  Tighten with roux if necessary.  Keep hot for service.  Enchilada sauce is a general, all purpose Mexican sauce.    Source: ARAMARK.net Revised by: Complete Purchasing Services/GESPRA"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                31,
+                16,
+                18,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lactose Restricted",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [
+                1
+            ],
+            "therapeuticCategoryNames": [
+                "International"
+            ],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 0.04,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T00:37:37.247+00:00",
+            "dateCreated": "2024-11-27T06:05:40.677+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "32368_1",
+            "name": "Gnocchi with Tomato Sauce Puree",
+            "friendlyName": "Gnocchi with Tomato Sauce Puree.",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Gnocchi, prepared 18.00",
+                "Tomato Sauce"
+            ],
+            "ingredientNames": [
+                "Gnocchi, prepared",
+                "Tomato Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Remove required servings from the regular recipe (without sauce) and place in Blender. blend until desired consistency is reached. Add tomato sauce to help blending. Heat to 74°c/165°F. Serve with appropriate sauce poured on top. Hold hot food for service at 60°C/140°F or higher.",
+            "instructionSteps": [
+                "Remove required servings from the regular recipe (without sauce) and place in Blender. blend until desired consistency is reached. Add tomato sauce to help blending. Heat to 74°c/165°F. Serve with appropriate sauce poured on top. Hold hot food for service at 60°C/140°F or higher."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                12
+            ],
+            "therapeuticDimensionNames": [
+                "Pureed"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3523,
+            "facilityGroupId": 242,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 18,
+            "costPerServing": 1.3,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2017-12-29T16:47:26.36+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "70016_1",
+            "name": "Spaghetti & Veg. Meat Sauce",
+            "friendlyName": "Spaghetti & Veg. Meat Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Veg Meat Sauce 1.50",
+                "Spaghetti 2.66",
+                "Water 3.50"
+            ],
+            "ingredientNames": [
+                "Veg Meat Sauce",
+                "Spaghetti",
+                "Water"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Pull meat sauce from freezer. Cook to internal temp. of 74C/165F held for 15 seconds. Heat sauce to internal temperature of 71C/160F for 15 seconds. Cook spaghetti in boiling water.  Drain. 125 ml spaghetti and 125 ml sauce per serving. CCP - Maintain >140F/60C for only 4 hours. CCP - Cool: Product must reach 140F/60C to 70F/21C within 2 hours and 70F/21C to 40F/4C within 4 hours. CCP - Reheat: to temp. of 165F/74C held for 15 seconds within 1 hour - one time only",
+            "instructionSteps": [
+                "Pull meat sauce from freezer. Cook to internal temp. of 74C/165F held for 15 seconds. Heat sauce to internal temperature of 71C/160F for 15 seconds.",
+                "Cook spaghetti in boiling water.  Drain. 125 ml spaghetti and 125 ml sauce per serving. CCP - Maintain >140F/60C for only 4 hours. CCP - Cool: Product must reach 140F/60C to 70F/21C within 2 hours and 70F/21C to 40F/4C within 4 hours. CCP - Reheat: to temp. of 165F/74C held for 15 seconds within 1 hour - one time only"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 764,
+            "facilityGroupId": 266,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 10,
+            "costPerServing": 0.9,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-09-24T18:20:34.313+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "46591_1",
+            "name": "Sauce, Cheese",
+            "friendlyName": "Cheese Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Cheese Sauce 2.00"
+            ],
+            "ingredientNames": [
+                "Cheese Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Follow instructions on package. Hold product hot for service at {>140°F/60°C for a maximum of 2 hours}.",
+            "instructionSteps": [
+                "Follow instructions on package. Hold product hot for service at {>140°F/60°C for a maximum of 2 hours}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 1109,
+            "facilityGroupId": 158,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 60,
+            "costPerServing": 0.1,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2019-05-03T17:51:12.6+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "73842_1",
+            "name": "Creamy Pesto Sauce w/ Chicken",
+            "friendlyName": "Creamy Pesto Sauce w/ Chicken",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Cream OS Dry Mix 1.50",
+                "Sauce,Pesto 90.00"
+            ],
+            "ingredientNames": [
+                "Sauce,Cream OS Dry Mix",
+                "Sauce,Pesto"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Prepare cream sauce as per corresponding recipe. Whisk in pesto until completely combined. Ensure sauce reaches an internal temperature of at least {165°F/74°C for a minimum of 15 seconds}. Hold hot for service at {>140°F/60°C}.",
+            "instructionSteps": [
+                "Prepare cream sauce as per corresponding recipe. Whisk in pesto until completely combined. Ensure sauce reaches an internal temperature of at least {165°F/74°C for a minimum of 15 seconds}. Hold hot for service at {>140°F/60°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3332,
+            "facilityGroupId": 11225,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.08,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:19.243+00:00",
+            "dateCreated": "2021-12-16T21:33:25.987+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "22501_1",
+            "name": "Sauce,Cream",
+            "friendlyName": "Cream Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Bechamel 1000.00 REC",
+                "Cream,Heavy 35% 125.00 AP",
+                "Pepper,White Ground 1.00 AP"
+            ],
+            "ingredientNames": [
+                "Sauce,Bechamel",
+                "Cream,Heavy 35%",
+                "Pepper,White Ground"
+            ],
+            "ingredientAttributes": [
+                "REC",
+                "AP"
+            ],
+            "instructions": "Prepare bechamel as per regular recipe. Add cream to sauce and whisk to combine.  Bring to a simmer for approx 3-4 minutes.  Season with white pepper.  Hold hot until needed at {>140°F/60°C for a maximum of 2 hours}.   Source: Complete Purchasing Services",
+            "instructionSteps": [
+                "Prepare bechamel as per regular recipe.",
+                "Add cream to sauce and whisk to combine.  Bring to a simmer for approx 3-4 minutes.  Season with white pepper.  Hold hot until needed at {>140°F/60°C for a maximum of 2 hours}.   Source: Complete Purchasing Services"
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 37,
+            "costPerServing": 0.11,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T10:07:40.82+00:00",
+            "dateCreated": "2024-11-27T13:44:40.043+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "26565_1",
+            "name": "Sauce,Cranb",
+            "friendlyName": "Cranb Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,Cranberry 750.00"
+            ],
+            "ingredientNames": [
+                "Sauce,Cranberry"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Serve accordingly.   This recipe is suitable for Minced diets.",
+            "instructionSteps": [
+                "Serve accordingly.   This recipe is suitable for Minced diets."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                8
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Modified Diabetic"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2666,
+            "facilityGroupId": 157,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.05,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2017-03-20T16:41:16.36+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "14192_1",
+            "name": "Sauce,Barbecue",
+            "friendlyName": "Barbecue Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Sauce,BBQ 1.50 AP"
+            ],
+            "ingredientNames": [
+                "Sauce,BBQ"
+            ],
+            "ingredientAttributes": [
+                "AP"
+            ],
+            "instructions": "Serve accordingly.",
+            "instructionSteps": [
+                "Serve accordingly."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                31,
+                16,
+                25
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lactose Restricted",
+                "Lacto Ovo Vegetarian",
+                "Easy to Chew"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": null,
+            "facilityGroupId": null,
+            "regionId": 0,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": false,
+            "servingCount": 50,
+            "costPerServing": 0.19,
+            "languageId": 1,
+            "translationStatusId": null,
+            "translationStatusName": "",
+            "dateLastUpdated": "2018-09-25T00:37:37.247+00:00",
+            "dateCreated": "2025-07-25T04:02:40.457+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "61850_1",
+            "name": "Tortellini with Alfredo Sauce",
+            "friendlyName": "Tortellini with Alfredo Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Tri Colour Tortellini 7.50",
+                "Alfredo Sauce 4.00"
+            ],
+            "ingredientNames": [
+                "Tri Colour Tortellini",
+                "Alfredo Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "1.Cook Tortellini according to package directions. Mix Cooked Tortellini with Alfredo sauce. 2.Mix Cooked Tortellini with the sauce. Heat to 85`//185`f. HACCP PROCEDURE *ENSURE THAT HOT FOOD DOES NOT FALL BELOW 60 C/140 F FOR LONGER THAN 20 MINUTES.",
+            "instructionSteps": [
+                "1.Cook Tortellini according to package directions. Mix Cooked Tortellini with Alfredo sauce. 2.Mix Cooked Tortellini with the sauce. Heat to 85`//185`f. HACCP PROCEDURE *ENSURE THAT HOT FOOD DOES NOT FALL BELOW 60 C/140 F FOR LONGER THAN 20 MINUTES."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 21393,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.26,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2020-11-30T20:32:31.98+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "36190_1",
+            "name": "Honey BBQ Sauce",
+            "friendlyName": "Honey BBQ Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "BBQ sauce 2.50",
+                "Honey, pure 4.00",
+                "Sugar, brown 50.00"
+            ],
+            "ingredientNames": [
+                "BBQ sauce",
+                "Honey, pure",
+                "Sugar, brown"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Mix BBQ sauce, honey and sugar together in a bowl. Heat to 130 degrees F for service.",
+            "instructionSteps": [
+                "Mix BBQ sauce, honey and sugar together in a bowl. Heat to 130 degrees F for service."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 135,
+            "facilityGroupId": 138,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 50,
+            "costPerServing": 0.09,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2018-03-14T19:01:52.33+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "73604_1",
+            "name": "Remoulade Sauce",
+            "friendlyName": "Remoulade Sauce.",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Mayonnaise 4.00",
+                "Hard Boiled Eggs, chopped fine 12.00",
+                "Garlic, minced 6.00",
+                "Mustard, prepared 120.00",
+                "Ketchup 120.00",
+                "Worcestershire sauce 100.00",
+                "Paprika 30.00",
+                "Horseradish 90.00",
+                "Vinegar 200.00",
+                "Parsley, finely chopped 225.00",
+                "Tobasco 10.00",
+                "Salt 15.00",
+                "Pepper, black 15.00"
+            ],
+            "ingredientNames": [
+                "Mayonnaise",
+                "Hard Boiled Eggs, chopped fine",
+                "Garlic, minced",
+                "Mustard, prepared",
+                "Ketchup",
+                "Worcestershire sauce",
+                "Paprika",
+                "Horseradish",
+                "Vinegar",
+                "Parsley, finely chopped",
+                "Tobasco",
+                "Salt",
+                "Pepper, black"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Mix all ingredients together in the food processor, except the eggs. After well blended, put into mixing bowl and fold in the chopped eggs. It's best to make the sauce the day before you will use the sauce. This gives the flavours a chance to meld together.  Serve accordingly.  Keep chilled for service at  {<40°F/4°C}.",
+            "instructionSteps": [
+                "Mix all ingredients together in the food processor, except the eggs. After well blended, put into mixing bowl and fold in the chopped eggs. It's best to make the sauce the day before you will use the sauce. This gives the flavours a chance to meld together.  Serve accordingly.  Keep chilled for service at  {<40°F/4°C}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 625,
+            "facilityGroupId": 204,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 90,
+            "costPerServing": 0.13,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-10-25T20:02:40.83+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "55953_1",
+            "name": "Sauce, Cheese",
+            "friendlyName": "Cheese Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Cheese Sauce 2.00"
+            ],
+            "ingredientNames": [
+                "Cheese Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Follow instructions on package. Hold product hot for service at {>140°F/60°C for a maximum of 2 hours}.",
+            "instructionSteps": [
+                "Follow instructions on package. Hold product hot for service at {>140°F/60°C for a maximum of 2 hours}."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1
+            ],
+            "therapeuticDimensionNames": [
+                "Regular "
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3641,
+            "facilityGroupId": 158,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 60,
+            "costPerServing": 0.1,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2023-08-18T20:46:21.323+00:00",
+            "dateCreated": "2019-05-03T17:51:12.6+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "32367_1",
+            "name": "Gnocchi with Tomato Sauce Minced",
+            "friendlyName": "Gnocchi with Tomato Sauce Minced.",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Gnocchi, prepared 20.00",
+                "Tomato Sauce"
+            ],
+            "ingredientNames": [
+                "Gnocchi, prepared",
+                "Tomato Sauce"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Remove required servings from the regular recipe (without sauce) and place in food processor. Process until desired consistency is reached. Add tomato sauce to help processing. Heat to 74°c/165°F. Serve with appropriate sauce poured on top. Hold hot food for service at 60°C/140°F or higher.",
+            "instructionSteps": [
+                "Remove required servings from the regular recipe (without sauce) and place in food processor. Process until desired consistency is reached. Add tomato sauce to help processing. Heat to 74°c/165°F. Serve with appropriate sauce poured on top. Hold hot food for service at 60°C/140°F or higher."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                29
+            ],
+            "therapeuticDimensionNames": [
+                "Minced & Moist"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3523,
+            "facilityGroupId": 242,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 20,
+            "costPerServing": 1.3,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:50.41+00:00",
+            "dateCreated": "2017-12-29T16:49:35.6+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "29111_1",
+            "name": "Broccoli with cheese sauce",
+            "friendlyName": "Broccoli with cheese sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Broccoli,Cut florets 8.00",
+                "Cheese sauce mix 1.00",
+                "Water 4.00"
+            ],
+            "ingredientNames": [
+                "Broccoli,Cut florets",
+                "Cheese sauce mix",
+                "Water"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Steam broccoli for 8 min and hold in steam table. Bring water to a boil and whisk in powder, DO NOT BOIL.  Serve a little sauce over every portion of broccoli to order.",
+            "instructionSteps": [
+                "Steam broccoli for 8 min and hold in steam table.",
+                "Bring water to a boil and whisk in powder, DO NOT BOIL.  Serve a little sauce over every portion of broccoli to order."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                8,
+                16,
+                18
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Modified Diabetic",
+                "Lacto Ovo Vegetarian",
+                "Gluten Restricted"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 3196,
+            "facilityGroupId": 209,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 140,
+            "costPerServing": 0.24,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": "2018-09-25T10:07:47.433+00:00",
+            "dateCreated": "2017-08-18T13:25:24.933+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        },
+        {
+            "recipeId": "68185_1",
+            "name": "Spaghetti with Meat Sauce",
+            "friendlyName": "Spaghetti with Meat Sauce",
+            "briefDescription": "",
+            "description": "",
+            "notes": "",
+            "menuItemDescription": "",
+            "ingredients": [
+                "Pasta,Spaghetti 25.00",
+                "Sauce,Meat 180 mL 25.00"
+            ],
+            "ingredientNames": [
+                "Pasta,Spaghetti",
+                "Sauce,Meat 180 mL"
+            ],
+            "ingredientAttributes": [],
+            "instructions": "Prepare spaghetti and meat sauce as per regular recipe.  Place spaghetti and meat sauce into a pan and Hold hot for service at {>140°F/60°C for a maximum of 2 hours}.  **For optimal food safety and nutrient retention, texture modifications should be done within one hour of service**    Discard any unused portions.    All texture modified recipes must be tested at Point of Service using the IDDSI Audit Tools to ensure the recipes meet the criteria of the IDDSI Framework and are suitable for each residents needs.",
+            "instructionSteps": [
+                "Prepare spaghetti and meat sauce as per regular recipe.  Place spaghetti and meat sauce into a pan and Hold hot for service at {>140°F/60°C for a maximum of 2 hours}.  **For optimal food safety and nutrient retention, texture modifications should be done within one hour of service**    Discard any unused portions.    All texture modified recipes must be tested at Point of Service using the IDDSI Audit Tools to ensure the recipes meet the criteria of the IDDSI Framework and are suitable for each residents needs."
+            ],
+            "categoryIds": [],
+            "categoryNames": [],
+            "therapeuticDimensionIds": [
+                1,
+                29,
+                8,
+                12,
+                20
+            ],
+            "therapeuticDimensionNames": [
+                "Regular ",
+                "Minced & Moist",
+                "Modified Diabetic",
+                "Pureed",
+                "Pureed Thickened"
+            ],
+            "therapeuticCategoryIds": [],
+            "therapeuticCategoryNames": [],
+            "companyId": 1,
+            "facilityId": 2097,
+            "facilityGroupId": 112,
+            "regionId": 1,
+            "statusId": 2,
+            "statusName": "Published",
+            "isCustom": true,
+            "servingCount": 25,
+            "costPerServing": 1.3,
+            "languageId": 1,
+            "translationStatusId": 4,
+            "translationStatusName": "Translation Approved",
+            "dateLastUpdated": null,
+            "dateCreated": "2021-06-10T15:56:28.453+00:00",
+            "productionAreaName": "",
+            "productionAreaId": null
+        }
+    ],
+    "totalCount": 7424,
+    "facets": {
+        "isCustom": [
+            {
+                "value": "True",
+                "count": 6592,
+                "displayName": "True"
+            },
+            {
+                "value": "False",
+                "count": 832,
+                "displayName": "False"
+            }
+        ],
+        "categoryNames": [
+            {
+                "value": "Z-Temp",
+                "count": 351,
+                "displayName": "Z-Temp"
+            },
+            {
+                "value": "Accompaniments",
+                "count": 62,
+                "displayName": "Accompaniments"
+            }
+        ],
+        "therapeuticDimensionNames": [
+            {
+                "value": "Regular ",
+                "count": 6415,
+                "displayName": "Regular "
+            },
+            {
+                "value": "Modified Diabetic",
+                "count": 4436,
+                "displayName": "Modified Diabetic"
+            },
+            {
+                "value": "Lacto Ovo Vegetarian",
+                "count": 1331,
+                "displayName": "Lacto Ovo Vegetarian"
+            },
+            {
+                "value": "Easy to Chew",
+                "count": 1016,
+                "displayName": "Easy to Chew"
+            },
+            {
+                "value": "Minced & Moist",
+                "count": 889,
+                "displayName": "Minced & Moist"
+            },
+            {
+                "value": "Pureed",
+                "count": 594,
+                "displayName": "Pureed"
+            },
+            {
+                "value": "Gluten Restricted",
+                "count": 394,
+                "displayName": "Gluten Restricted"
+            },
+            {
+                "value": "Soft & Bite Sized",
+                "count": 339,
+                "displayName": "Soft & Bite Sized"
+            },
+            {
+                "value": "Lactose Restricted",
+                "count": 338,
+                "displayName": "Lactose Restricted"
+            },
+            {
+                "value": "Pureed Thickened",
+                "count": 327,
+                "displayName": "Pureed Thickened"
+            }
+        ],
+        "statusName": [
+            {
+                "value": "Published",
+                "count": 7120,
+                "displayName": "Published"
+            },
+            {
+                "value": "Draft",
+                "count": 238,
+                "displayName": "Draft"
+            },
+            {
+                "value": "Expired",
+                "count": 66,
+                "displayName": "Expired"
+            }
+        ]
+    },
+    "highlights": {
+        "48545_1": [
+            "Worcestershire <em>sauce</em> 2.50",
+            "Hot <em>sauce</em> 4.00",
+            "Combine the ketchup, lemon zest and juice, horseradish and Worcestershire <em>sauce</em> in a small bowl.",
+            "Add hot <em>sauce</em> if desired.",
+            "<em>Sauce</em> Cocktail"
+        ],
+        "26391_1": [
+            "Lingonberry <em>sauce</em> 30.00",
+            "Serve lingonberry <em>sauce</em> with 1oz ladle",
+            "Lingonberry <em>sauce</em>"
+        ],
+        "46543_1": [
+            "Seafood <em>Sauce</em> 1.00",
+            "Recipe: Cocktail <em>Sauce</em>( # 18228--<em>Sauce</em> Cocktail Bulk) Lunch --<em>Sauce</em> Week: 1 Day: Wednesday Serving Size: 1 Fluid Ounce Cook Time: Cook Temperature: Cook Method: Recipe Yields Step # Prod/Recipe # Ingredients (Prep Method) 15 25 40 50 75 100 1 Not Linked <em>SAUCE</em> SEAFOOD CKTL 1 7/8 Cup 3 1/8 Cup 1 1/4 Qt 1 1/2 Qt 2 1/3 Qt 3 1/8 Qt Instructions : Step #: 1 WASH HANDS BEFORE BEGINNING PREPARATION.",
+            "CCP - Chill <em>sauce</em> to an internal temperature of <41F.",
+            "Cocktail <em>Sauce</em>"
+        ],
+        "33938_1": [
+            "apple <em>sauce</em> 1.00",
+            "open can apple <em>sauce</em> scoop into a nappie.",
+            "Apple <em>sauce</em>"
+        ],
+        "26590_1": [
+            "<em>Sauce</em>,Alfredo Classic 2.00",
+            "Pan Alfredo <em>sauce</em> as per production sheets cover & refrigerate.",
+            "On the villa re therm, ensuring and internal temperature of <em>sauce</em> reaches {165°F/74°C for at least 15 seconds}.",
+            "At the point of service top noodles with alfredo <em>sauce</em>.",
+            "<em>Sauce</em>,Alfredo"
+        ],
+        "63459_1": [
+            "Cheese <em>Sauce</em> Mix 640.00",
+            "In large <em>sauce</em>, whisk instant Cheese <em>Sauce</em> mix into cold water.",
+            "Cheese <em>Sauce</em>*"
+        ],
+        "50569_1": [
+            "<em>Sauce</em>,Tartar 15.00",
+            "Open <em>sauce</em> packet and serve on the plate.",
+            "Tartar <em>sauce</em>"
+        ],
+        "19847_1": [
+            "<em>Sauce</em>,Alfredo Mix 510.00 AP",
+            "In a saucepan, stir the <em>sauce</em> mix into cold water.",
+            "Ensure internal temperature of <em>sauce</em> reaches {165°F/74°C for at least 15 seconds}.",
+            "<em>Sauce</em>,Alfredo"
+        ],
+        "32001_1": [
+            "Tomato <em>sauce</em>, canned 8.52",
+            "Pesto <em>sauce</em>, frozen 4.00",
+            "Completely thaw pesto <em>sauce</em>.",
+            "Combine both ingredients in <em>sauce</em> pot and heat through",
+            "Pesto Tomato <em>Sauce</em>"
+        ],
+        "10664_1": [
+            "<em>Sauce</em>,Pasta Tomato 2.00 AP",
+            "Serve 40 mL tomato <em>sauce</em> in a ramekin for dipping.",
+            "Mozzarella,Sticks & Tomato <em>Sauce</em>"
+        ],
+        "61712_1": [
+            "Marinara <em>Sauce</em> 19.00",
+            "Add marinara <em>sauce</em>, and season to taste with Italian seasoning, garlic, salt and pepper.",
+            "<em>Sauce</em> Meat"
+        ],
+        "26135_1": [
+            "<em>Sauce</em>,Tomato 1.50 AP",
+            "Pour <em>sauce</em> into a pot and heat.",
+            "<em>Sauce</em>,Tomato OS"
+        ],
+        "56829_1": [
+            "Pasta <em>Sauce</em> 850.00",
+            "Pour in tomato <em>sauce</em>.",
+            "Rosee <em>Sauce</em>"
+        ],
+        "69160_1": [
+            "<em>Sauce</em>,Cream OS Dry Mix 1.50 REC",
+            "<em>Sauce</em>,Pesto 90.00 AP",
+            "Prepare cream <em>sauce</em> as per corresponding recipe.",
+            "Ensure <em>sauce</em> reaches an internal temperature of at least {165°F/74°C for a minimum of 15 seconds}.",
+            "<em>Sauce</em>,Pesto Cream"
+        ],
+        "61274_1": [
+            "Apple <em>Sauce</em> Unsweetened 6.25",
+            "Portion apple <em>sauce</em> into serving bowls.",
+            "Apple <em>sauce</em>, unsweetened"
+        ],
+        "55593_1": [
+            "Seafood <em>Sauce</em> 750.00",
+            "Seafood <em>Sauce</em>"
+        ],
+        "60989_1": [
+            "Apple <em>Sauce</em> Unsweetened 6.25",
+            "Portion apple <em>sauce</em> into serving bowls.",
+            "Apple <em>sauce</em>, unsweetened"
+        ],
+        "73818_1": [
+            "Berry <em>Sauce</em> 6.20",
+            "Berry <em>Sauce</em> 35.00",
+            "Berry <em>Sauce</em>"
+        ],
+        "36285_1": [
+            "Tomato <em>sauce</em>, canned 11.36",
+            "Heat <em>sauce</em> in streamer to internal temperature of 185 degrees F before service",
+            "<em>Sauce</em> Rose"
+        ],
+        "60809_1": [
+            "Apple <em>Sauce</em> Unsweetened 6.25",
+            "Portion apple <em>sauce</em> into serving bowls.",
+            "Apple <em>sauce</em>, unsweetened"
+        ],
+        "67463_1": [
+            "hoisin <em>sauce</em> 3.78",
+            "hoisin <em>sauce</em>"
+        ],
+        "49740_1": [
+            "Cranberry <em>Sauce</em> 375.00",
+            "1) Put some <em>sauce</em> in a bowl for both floors. 2) Scoop onto plate during service.",
+            "Cranberry <em>Sauce</em> MH"
+        ],
+        "9122_1": [
+            "<em>Sauce</em>,Tartar 1.50 AP",
+            "Mix the taragon into the tartar <em>sauce</em> and stir until well combined.",
+            "<em>Sauce</em>,Tartar Tarragon"
+        ],
+        "28698_1": [
+            "BBQ <em>Sauce</em> 250.00",
+            "In a <em>sauce</em> pan heat ingredients until melted and combined.",
+            "Orange BBQ <em>Sauce</em>"
+        ],
+        "61416_1": [
+            "Apple <em>Sauce</em> Unsweetened 6.25",
+            "Portion apple <em>sauce</em> into serving bowls.",
+            "Apple <em>sauce</em>, unsweetened"
+        ],
+        "61558_1": [
+            "Apple <em>Sauce</em> Unsweetened 6.25",
+            "Portion apple <em>sauce</em> into serving bowls.",
+            "Apple <em>sauce</em>, unsweetened"
+        ],
+        "61131_1": [
+            "Apple <em>Sauce</em> Unsweetened 6.25",
+            "Portion apple <em>sauce</em> into serving bowls.",
+            "Apple <em>sauce</em>, unsweetened"
+        ],
+        "10373_1": [
+            "<em>Sauce</em>,Marinara 2.00 REC",
+            "Prepare marinara <em>sauce</em> as per recipe.",
+            "Add the meatballs to the <em>sauce</em>.",
+            "Beef,Meatballs Tomato <em>Sauce</em>"
+        ],
+        "56751_1": [
+            "<em>Sauce</em>,Tomato 1.50",
+            "Pour <em>sauce</em> into a pot and heat.",
+            "Copy of <em>Sauce</em>,Tomato OS"
+        ],
+        "74590_1": [
+            "Veg Meat <em>Sauce</em> 1.50",
+            "Pull meat <em>sauce</em> from freezer.",
+            "Heat <em>sauce</em> to internal temperature of 71C/160F for 15 seconds.",
+            "Drain. 125 ml spaghetti and 125 ml <em>sauce</em> per serving.",
+            "Meat <em>Sauce</em>"
+        ],
+        "33650_1": [
+            "Cherry <em>Sauce</em> 1.00",
+            "Cherry <em>Sauce</em>"
+        ],
+        "16769_1": [
+            "strawberry <em>sauce</em> 30.00",
+            "Strawberry <em>sauce</em>"
+        ],
+        "50758_1": [
+            "Cheese <em>sauce</em> 1.00",
+            "Make cheese <em>sauce</em> according to directions on package.",
+            "Cauliflower w/ cheese <em>sauce</em>"
+        ],
+        "21381_1": [
+            "Tomato Basil Pasta <em>Sauce</em> 1.50",
+            "Heat <em>sauce</em> as per manufacturers instructions.",
+            "Tomato Basil <em>Sauce</em>"
+        ],
+        "27821_1": [
+            "White <em>Sauce</em>  800.00",
+            "Prepare whits <em>sauce</em> as per the regular recipe.",
+            "Keep hot until needed Gently whisk juice, ginger, and chives into white <em>sauce</em> and hold for service.",
+            "Orange Ginger Cream <em>Sauce</em>"
+        ],
+        "9460_1": [
+            "<em>Sauce</em>,Hot 1.00 AP",
+            "Sauté 5 minutes  Add stock, bring <em>sauce</em> to a boil and simmer 20 minutes.",
+            "Add salt, hot <em>sauce</em> and oregano; simmer 5 minutes.",
+            "Ensure internal temperature of <em>sauce</em> reaches at least {165°F/74°C for a minimum of 15 seconds}.",
+            "<em>Sauce</em> should be the consistency of a thin cream <em>sauce</em>.",
+            "Enchilada <em>sauce</em> is a general, all purpose Mexican <em>sauce</em>.",
+            "<em>Sauce</em>,Enchilada"
+        ],
+        "32368_1": [
+            "Tomato <em>Sauce</em>",
+            "Remove required servings from the regular recipe (without <em>sauce</em>) and place in Blender. blend until desired consistency is reached.",
+            "Add tomato <em>sauce</em> to help blending.",
+            "Serve with appropriate <em>sauce</em> poured on top.",
+            "Gnocchi with Tomato <em>Sauce</em> Puree"
+        ],
+        "70016_1": [
+            "Veg Meat <em>Sauce</em> 1.50",
+            "Pull meat <em>sauce</em> from freezer.",
+            "Heat <em>sauce</em> to internal temperature of 71C/160F for 15 seconds.",
+            "Drain. 125 ml spaghetti and 125 ml <em>sauce</em> per serving.",
+            "Meat <em>Sauce</em>"
+        ],
+        "46591_1": [
+            "Cheese <em>Sauce</em> 2.00",
+            "<em>Sauce</em>, Cheese"
+        ],
+        "73842_1": [
+            "<em>Sauce</em>,Cream OS Dry Mix 1.50",
+            "<em>Sauce</em>,Pesto 90.00",
+            "Prepare cream <em>sauce</em> as per corresponding recipe.",
+            "Ensure <em>sauce</em> reaches an internal temperature of at least {165°F/74°C for a minimum of 15 seconds}.",
+            "Creamy Pesto <em>Sauce</em> w/ Chicken"
+        ],
+        "22501_1": [
+            "<em>Sauce</em>,Bechamel 1000.00 REC",
+            "Add cream to <em>sauce</em> and whisk to combine.",
+            "<em>Sauce</em>,Cream"
+        ],
+        "26565_1": [
+            "<em>Sauce</em>,Cranberry 750.00",
+            "<em>Sauce</em>,Cranb"
+        ],
+        "14192_1": [
+            "<em>Sauce</em>,BBQ 1.50 AP",
+            "<em>Sauce</em>,Barbecue"
+        ],
+        "61850_1": [
+            "Alfredo <em>Sauce</em> 4.00",
+            "Mix Cooked Tortellini with Alfredo <em>sauce</em>. 2.Mix Cooked Tortellini with the <em>sauce</em>.",
+            "Tortellini with Alfredo <em>Sauce</em>"
+        ],
+        "36190_1": [
+            "BBQ <em>sauce</em> 2.50",
+            "Mix BBQ <em>sauce</em>, honey and sugar together in a bowl.",
+            "Honey BBQ <em>Sauce</em>"
+        ],
+        "73604_1": [
+            "Worcestershire <em>sauce</em> 100.00",
+            "It's best to make the <em>sauce</em> the day before you will use the <em>sauce</em>.",
+            "Remoulade <em>Sauce</em>"
+        ],
+        "55953_1": [
+            "Cheese <em>Sauce</em> 2.00",
+            "<em>Sauce</em>, Cheese"
+        ],
+        "32367_1": [
+            "Tomato <em>Sauce</em>",
+            "Remove required servings from the regular recipe (without <em>sauce</em>) and place in food processor.",
+            "Add tomato <em>sauce</em> to help processing.",
+            "Serve with appropriate <em>sauce</em> poured on top.",
+            "Gnocchi with Tomato <em>Sauce</em> Minced"
+        ],
+        "29111_1": [
+            "Cheese <em>sauce</em> mix 1.00",
+            "Serve a little <em>sauce</em> over every portion of broccoli to order.",
+            "Broccoli with cheese <em>sauce</em>"
+        ],
+        "68185_1": [
+            "<em>Sauce</em>,Meat 180 mL 25.00",
+            "Prepare spaghetti and meat <em>sauce</em> as per regular recipe.",
+            "Place spaghetti and meat <em>sauce</em> into a pan and Hold hot for service at {>140°F/60°C for a maximum of 2 hours}.",
+            "Spaghetti with Meat <em>Sauce</em>"
+        ]
+    },
+    "maxScore": 1,
+    "searchId": "eb2df182",
+    "executionTimeMs": 2202,
+    "searchText": "Sauce",
+    "currentPage": 1,
+    "totalPages": 149,
+    "hasMoreResults": true
+}
